@@ -22,6 +22,7 @@
     xdg.configFile = {
       "sway/config".source = config.custom.dotfiles.link ./sway/config;
       "sway/outputs".source = config.custom.dotfiles.link config.custom.sway.outputsFile;
+      "fuzzel/fuzzel.ini".source = config.custom.dotfiles.link ./fuzzel/fuzzel.ini;
     };
 
     home.packages = with pkgs; [
