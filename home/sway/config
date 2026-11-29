@@ -62,6 +62,7 @@ client.urgent           $peach    $base      $peach $mauve
 
 output * bg $crust solid_color
 default_border pixel 2
+smart_borders on
 
 
 # Applications
