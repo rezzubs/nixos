@@ -9,7 +9,6 @@
 
   programs.firefox = {
     enable = true;
-    # firefox 157 is not in stable yet
-    package = pkgs.unstable.firefox;
+    package = pkgs.firefox;
   };
 }
