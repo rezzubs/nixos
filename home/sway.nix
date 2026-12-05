@@ -23,6 +23,7 @@
       "sway/config".source = config.custom.dotfiles.link ./sway/config;
       "sway/outputs".source = config.custom.dotfiles.link config.custom.sway.outputsFile;
       "fuzzel/fuzzel.ini".source = config.custom.dotfiles.link ./fuzzel/fuzzel.ini;
+      "swaylock/config".source = config.custom.dotfiles.link ./swaylock/config;
     };
 
     home.packages = with pkgs; [
