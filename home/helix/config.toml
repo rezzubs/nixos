@@ -10,6 +10,11 @@ normal = "block"
 [editor.indent-guides]
 render = true
 
-[keys.normal.space]
-t = ":toggle soft-wrap.enable"
+[editor.soft-wrap]
+enable = true
+
+[keys.normal]
+# gq like vim
+g = { q = ":reflow" }
+space = { t = ":toggle soft-wrap.enable" }
 
