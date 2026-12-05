@@ -1,0 +1,15 @@
+theme = "catppuccin_mocha"
+
+[editor]
+line-number = "relative"
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+
+[editor.indent-guides]
+render = true
+
+[keys.normal.space]
+t = ":toggle soft-wrap.enable"
+

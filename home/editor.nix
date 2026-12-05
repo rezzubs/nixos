@@ -1,5 +1,9 @@
 # Helix as the default editor.
-{ lib, pkgs, ... }:
+{
+  config,
+  pkgs,
+  ...
+}:
 {
   home.packages = with pkgs; [
     # enable a nix language server and formatter globally.
@@ -10,57 +14,10 @@
   programs.helix = {
     enable = true;
     defaultEditor = true;
+  };
 
-    settings = {
-      theme = "catppuccin_mocha";
-
-      keys.normal.space.t = ":toggle soft-wrap.enable";
-
-      editor = {
-        line-number = "relative";
-
-        cursor-shape = {
-          insert = "bar";
-          normal = "block";
-        };
-
-        indent-guides.render = true;
-      };
-    };
-
-    languages = {
-      language-server.rust-analyzer.config = {
-        check.command = "clippy";
-      };
-
-      language =
-        let
-          # Common settings applied to all languages.
-          commonConfig = {
-            auto-format = true;
-          };
-          # Language level overrides. Empty table to include at least the common
-          # config.
-          languages = {
-            nix = { };
-
-            python = {
-              # Uncomment when the next release of helix lands. See
-              # https://github.com/helix-editor/helix/pull/14481
-              # language-servers = ["ruff" "ty"];
-              # code-actions-on-save = ["source.organizeImports.ruff"];
-            };
-            rust = { };
-          };
-        in
-        lib.mapAttrsToList (
-          name: values:
-          commonConfig
-          // {
-            inherit name;
-          }
-          // values
-        ) languages;
-    };
+  xdg.configFile = {
+    "helix/config.toml".source = config.custom.dotfiles.link ./helix/config.toml;
+    "helix/languages.toml".source = config.custom.dotfiles.link ./helix/languages.toml;
   };
 }
