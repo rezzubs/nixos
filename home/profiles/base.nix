@@ -8,6 +8,7 @@
     ../editor.nix
     ../nushell.nix
     ../vcs.nix
+    ../zellij.nix
   ];
 
   home = {

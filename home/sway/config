@@ -2,7 +2,7 @@
 include ~/.config/sway/outputs
 
 set $mod Mod4
-set $term ghostty
+set $term zellij terminal
 set $menu fuzzel
 
 floating_modifier $mod normal

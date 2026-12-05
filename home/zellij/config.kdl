@@ -1,0 +1,19 @@
+attention {
+    desktop_notifications {
+        done false
+        failed false
+        needs_you false
+    }
+}
+
+default_shell "nu"
+
+keybinds preset="unlock-first"
+
+pane_frames false
+
+scroll_buffer_size 100000
+
+show_startup_tips false
+
+theme "catppuccin-mocha"
