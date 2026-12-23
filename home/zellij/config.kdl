@@ -17,3 +17,7 @@ scroll_buffer_size 100000
 show_startup_tips false
 
 theme "catppuccin-mocha"
+
+terminal {
+    font "Intel One Mono"
+}

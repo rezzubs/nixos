@@ -3,6 +3,7 @@
 {
   imports = [
     ./base.nix
+    ../fonts.nix
     ../ghostty.nix
     ../obsidian.nix
   ];
