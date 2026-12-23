@@ -3,7 +3,11 @@
 {
   imports = [ ./dotfiles.nix ];
 
-  programs.nushell.enable = true;
+  programs.nushell = {
+    enable = true;
+    # Load home.sessionVariables / sessionPath when nu starts without them.
+    loadSessionVariables = true;
+  };
 
   # Home-manager generates config.nu with the shell integrations, so personal
   # settings go in an autoload file, which nushell sources after it.

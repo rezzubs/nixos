@@ -34,7 +34,11 @@
     fd.enable = true;
 
     # fuzzy finder
-    fzf.enable = true;
+    fzf = {
+      enable = true;
+      # atuin owns Ctrl-R
+      historyWidget.command = "";
+    };
 
     # grep but better
     ripgrep.enable = true;
