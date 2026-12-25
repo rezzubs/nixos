@@ -21,6 +21,10 @@
   # /etc/sway/config.d.
   security.soteria.enable = true;
 
+  # Secret Service provider for apps like Obsidian. The login PAM service
+  # unlocks the default keyring with the tty1 login password.
+  services.gnome.gnome-keyring.enable = true;
+
   # There is no display manager. Only the first login on tty1 starts the
   # compositor, other ttys stay usable as a fallback.
   programs.bash.loginShellInit = ''
